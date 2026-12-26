@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find the direction of the qibla from where you are.">
+<title>Bangsalah</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="favicon.svg" alt="" width="30" height="30">Bangsalah</a>
+<nav id="menu"><a href="learn.html" data-tl="Mag-aral">Learn</a><a href="index.html#about" data-tl="Tungkol">About</a><a href="contact.html" data-tl="Makipag-ugnayan">Contact</a><a href="privacy.html" data-tl="Pagkapribado">Privacy</a></nav>
+<button id="lang" type="button">Filipino</button>
+<button id="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span></button>
+</div></header>
+<main>
+<noscript><p class="wrap">Bangsalah needs JavaScript turned on.</p></noscript>
+<div class="wrap narrow qibla">
+<h1 data-tl="Direksyon ng Qibla">Qibla direction</h1>
+<div class="card">
+<svg id="compass" viewBox="0 0 200 200" role="img" aria-label="Qibla compass">
+<g id="dial"><circle cx="100" cy="100" r="92"/><text x="100" y="24">N</text><text x="181" y="105">E</text><text x="100" y="186">S</text><text x="19" y="105">W</text>
+<g id="needle" hidden><path d="M100 36L113 100H87Z"/><rect x="90" y="40" width="20" height="18" rx="2"/></g></g>
+<circle class="hub" cx="100" cy="100" r="6"/>
+</svg>
+<p id="result" role="status"></p>
+<p><button id="find" class="go" type="button" data-tl="Hanapin ang Qibla">Find Qibla</button></p>
+<p class="mut" data-tl="Ilapag nang patag ang telepono at ilayo sa metal o magnet. Kung hindi sigurado, magtanong sa malapit na masjid.">Hold your phone flat, away from metal or magnets. If unsure, check with a nearby mosque.</p>
+<p class="mut" data-tl="Sa device mo lang ginagamit ang lokasyon at hindi ito sine-save.">Your location is used only on your device and is not saved.</p>
+</div>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<div><a class="brand" href="index.html"><img src="favicon.svg" alt="" width="26" height="26">Bangsalah</a>
+</div>
+<div class="links"><a href="qibla.html">Qibla</a><a href="contact.html" data-tl="Makipag-ugnayan">Contact</a><a href="privacy.html" data-tl="Pagkapribado">Privacy</a></div>
+<p class="note" data-tl="Mag-aral din sa kwalipikadong guro.">Please also learn with a qualified teacher.</p>
+<p class="copy">© 2026 Bangsalah</p>
+</div></footer>
+<script src="js/common.js"></script>
+<script src="js/qibla.js"></script>
+<script src="js/scroll.js"></script>
+</body>
+</html>
